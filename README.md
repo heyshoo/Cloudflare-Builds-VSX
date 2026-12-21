@@ -48,7 +48,7 @@ Cloudflare Builds is not published to a marketplace, so self-hosting means build
 1. Clone the repository and install dependencies (requires Node.js 20 or later, npm 10 or later, and VS Code 1.95.0 or later):
 
    ```sh
-   git clone https://github.com/madscientist111/Cloudflare-Builds-VSX.git
+   git clone https://github.com/heyshoo/Cloudflare-Builds-VSX.git
    cd Cloudflare-Builds-VSX
    npm ci
    ```

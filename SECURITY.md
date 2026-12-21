@@ -4,7 +4,7 @@
 
 Do not open a public issue for a suspected vulnerability or include API tokens, build logs, account identifiers, or other confidential data in an issue.
 
-Use [GitHub private vulnerability reporting](https://github.com/madscientist111/Cloudflare-Builds-VSX/security/advisories/new). If a credential may have been exposed, revoke it before submitting the report.
+Use [GitHub private vulnerability reporting](https://github.com/heyshoo/Cloudflare-Builds-VSX/security/advisories/new). If a credential may have been exposed, revoke it before submitting the report.
 
 ## Data-handling commitments
 
